@@ -62,11 +62,11 @@
 
 #### 🧰 AI 활용 · 협업 · 서비스 기획
 
-- 🤖 **[생성형 AI Tool 기반 AI 활용 기초](./01_Generative_AI/summary/summary.md)** | 2026.12.18
+- 🤖 **[생성형 AI Tool 기반 AI 활용 기초](./01_Generative_AI/summary/summary.md/)** | 2026.12.18
   - 프롬프트 작성, 코드 설명·생성·오류 해결, 책임 있는 AI 활용
-- 🔀 **[Git·GitHub 기초 및 버전관리](./02_Git_GitHub/)** | 2026.12.21
+- 🔀 **[Git·GitHub 기초 및 버전관리](./02_Git_GitHub/summary/summary.md/)** | 2026.12.21
   - Git 버전관리, GitHub 저장소·포트폴리오 구성
-- ✨ **[생성형 AI Tool 기반 AI 활용 심화](./01_Generative_AI/summary/summary.md)** | 2027.03.02
+- ✨ **[생성형 AI Tool 기반 AI 활용 심화](./01_Generative_AI/)** | 2027.03.02
   - AI 지원 개발 프로세스, 생성 코드 리뷰·테스트·보안 점검
 - 💼 **AI·헬스케어 창업 및 서비스 기획** | 2027.04.23
   - 시장 문제 발굴, 비즈니스모델·MVP 설계
