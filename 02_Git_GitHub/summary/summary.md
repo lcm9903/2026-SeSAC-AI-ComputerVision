@@ -1,6 +1,6 @@
 # Git·GitHub 기초 및 협업
 
-## Day 2 Git·GitHub 기초 및 버전 관리
+## Day 2. Git·GitHub 기초 및 버전 관리
 
 ### 오늘 배운 내용
 

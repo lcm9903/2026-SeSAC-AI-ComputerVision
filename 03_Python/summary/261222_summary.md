@@ -1,6 +1,6 @@
 # Python 기초
 
-## Day 01. Python과 첫 만남
+## Day 3. Python과 첫 만남
 
 ### 오늘 배운 내용
 
